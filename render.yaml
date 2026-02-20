@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: render-messenger-backend
+    env: node
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && node src/server.js
+    envVars:
+      - key: PORT
+        value: 3001
+      - key: FRONTEND_URL
+        sync: false
+      - key: JWT_SECRET
+        sync: false
+      - key: DATABASE_PATH
+        value: /tmp/database.db
+
+  - type: web
+    name: render-messenger-frontend
+    env: node
+    buildCommand: cd frontend && npm install && npm run build
+    startCommand: cd frontend && node server.js
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: VITE_SOCKET_URL
+        sync: false

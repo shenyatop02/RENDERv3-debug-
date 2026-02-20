@@ -1,0 +1,98 @@
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0a0a0f 0%, #1a1a2e 50%, #2d1b4e 100%);
+  padding: 20px;
+}
+
+.auth-paper {
+  padding: 40px;
+  background: rgba(26, 26, 46, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(156, 39, 176, 0.3);
+  box-shadow: 0 8px 32px rgba(156, 39, 176, 0.2);
+}
+
+.auth-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.auth-icon {
+  font-size: 64px !important;
+  color: #9C27B0;
+  margin-bottom: 16px;
+}
+
+.auth-title {
+  font-weight: 700;
+  background: linear-gradient(135deg, #9C27B0, #E040FB);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 8px;
+}
+
+.auth-subtitle {
+  color: #9e9e9e;
+  font-weight: 300;
+}
+
+.auth-tabs {
+  margin-bottom: 20px;
+}
+
+.auth-tabs .MuiTab-root {
+  color: #9e9e9e !important;
+}
+
+.auth-tabs .Mui-selected {
+  color: #9C27B0 !important;
+}
+
+.auth-tabs .MuiTabs-indicator {
+  background: #9C27B0 !important;
+}
+
+.auth-error {
+  margin-bottom: 20px;
+  background: rgba(211, 47, 47, 0.1) !important;
+  border: 1px solid rgba(211, 47, 47, 0.3);
+}
+
+.auth-button {
+  margin-top: 24px;
+  background: linear-gradient(135deg, #9C27B0, #7B1FA2) !important;
+  padding: 14px !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+}
+
+.auth-button:hover {
+  background: linear-gradient(135deg, #7B1FA2, #6A1B9A) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(156, 39, 176, 0.4);
+}
+
+.auth-button:disabled {
+  background: #4a4a4a !important;
+  transform: none;
+}
+
+.auth-button .Mui-disabled {
+  color: #9e9e9e !important;
+}
+
+.MuiTextField-root .MuiOutlinedInput-root {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.MuiTextField-root .MuiOutlinedInput-root:hover .MuiOutlinedInput-notchedOutline {
+  border-color: #9C27B0;
+}
+
+.MuiTextField-root .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+  border-color: #9C27B0;
+}
